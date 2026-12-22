@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+data/agency.db
+.ipynb_checkpoints/
+.pytest_cache/
+requirements-full.txt
